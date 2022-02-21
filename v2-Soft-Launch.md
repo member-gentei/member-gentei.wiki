@@ -12,7 +12,7 @@ To add the bot to your server, register on https://gentei.tindabox.net and follo
 
 ## Membership management overview
 
-> **SOFT LAUNCH NOTE**: Exclusive role management will roll out on Feb 21~22. Roles will not be removed until that happens.
+> **SOFT LAUNCH NOTE**: Exclusive role management will roll out on Feb 21~22. Roles will not be removed properly until that happens.
 
 1. The bot establishes **exclusive** management of specified Discord roles. Any user who does not pass a membership check will be removed from the role, and any user that passes will be granted the role.
 1. Gentei refreshes memberships daily, starting at around ~1PM GMT-7. You may notice batches of membership changes around that time.
