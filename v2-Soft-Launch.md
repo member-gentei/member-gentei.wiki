@@ -12,7 +12,7 @@ To add the bot to your server, register on https://gentei.tindabox.net and follo
 
 ## Membership management overview
 
-> **SOFT LAUNCH NOTE**: Exclusive role management will roll out on Feb 21~22. Roles will not be removed properly until that happens.
+> **SOFT LAUNCH NOTE**: Exclusive role management is not in effect yet. Roles will not be removed from ineligible users automatically until this message is removed.
 
 1. The bot establishes **exclusive** management of specified Discord roles. Any user who does not pass a membership check will be removed from the role, and any user that passes will be granted the role.
 1. Gentei refreshes memberships daily, starting at around ~1PM GMT-7. You may notice batches of membership changes around that time.
@@ -60,6 +60,12 @@ There's not really anything we can do about that past asking YouTube to reclassi
 Membership tenure and level information (e.g. member for 6 months or a "tier 2" member) is not available via the YouTube API from the channel member's end. 
 
 It is however available for the "target" YouTube channels as the [members.list](https://developers.google.com/youtube/v3/docs/members/list) API call, which is likely how Discord's official [YouTube Channel Memberships integration](https://support.discord.com/hc/en-us/articles/215162978-Youtube-Channel-Memberships-Integration-FAQ) works. Discord however does not use tier or tenure information for role assignment.
+
+### How does Gentei pick members-only videos for verification?
+
+A video is randomly chosen from the unlisted playlist of membership videos that YouTube maintains for each channel that has membership monetization enabled. This can cause issues with checking YouTube memberships against tier-restricted videos, (e.g. Gentei randomly picks a Tier 3 video, so anyone with Tier 1 + 2 doesn't "count") so please reach out so that I can set the membership check video ID manually.
+
+Gentei cannot automatically detect or work around this issue, so manual intervention is required in every case.
 
 ### Can I use Gentei for free... and for commercial use?
 
