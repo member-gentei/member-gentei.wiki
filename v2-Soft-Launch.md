@@ -35,13 +35,12 @@ In general, Gentei will have management commands if it's handy to be able to men
 
 * `/gentei manage map` - creates a role mapping between `youtube-channel-id` and `role`. The bot will briefly add and remove itself from this role to ensure that it can actually manage membership.
 * `/gentei manage unmap` - removes the role mapping for `youtube-channel-id` and/or `role`.
+* `/gentei manage audit-set` - posts role management audit logs to `channel`. It will send a test message to confirm that it can.
+* `/gentei manage audit-off` - turns off role management audit logs
 
 > **SOFT LAUNCH NOTE**: The commands below will be implemented during the soft launch period.
 
-* `/gentei manage audit` - posts role management audit logs to `channel`. It will send a test message to confirm that it can.
-* `/gentei manage audit off` - turns off role management audit logs
 * `/gentei manage check` - perform a membership check now for a specified user.
-
 
 ## FAQ
 
