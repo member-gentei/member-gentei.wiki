@@ -18,6 +18,14 @@ To add the bot to your server, register on https://gentei.tindabox.net and follo
 1. Gentei refreshes memberships daily, starting at around ~1PM GMT-7. You may notice batches of membership changes around that time.
 
 
+## Audit log channel
+
+You can use slash commands, described below, to configure a channel to receive role changes made by the bot. They'll generally look something like this, including the reason and Discord role.
+
+![](https://user-images.githubusercontent.com/4490736/156107495-7162e197-bad7-4af4-8c4f-e591b9b3b5a2.png)
+
+This is known to be particularly useful for large servers and less technical moderation teams with understanding what the bot is doing.
+
 ## Bot commands
 
 Gentei's slash commands are available at `/gentei`. Responses are only visible to the sender.
