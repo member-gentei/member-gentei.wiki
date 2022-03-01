@@ -24,7 +24,7 @@ You can use slash commands, described below, to configure a channel to receive r
 
 ![](https://user-images.githubusercontent.com/4490736/156107495-7162e197-bad7-4af4-8c4f-e591b9b3b5a2.png)
 
-This is known to be particularly useful for large servers and less technical moderation teams with understanding what the bot is doing.
+This is known to be particularly useful to help with understanding what the bot is doing in large servers and/or with less technical moderation teams.
 
 ## Bot commands
 
