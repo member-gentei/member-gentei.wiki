@@ -26,6 +26,11 @@ You can use slash commands, described below, to configure a channel to receive r
 
 This is known to be particularly useful to help with understanding what the bot is doing in large servers and/or with less technical moderation teams.
 
+At minimum, the bot requires two permissions on the channel. When you attempt to configure an audit log channel, the bot will try to send a test message that uses both of these permissions:
+
+1. `Send Messages` 
+1. `Embed Links`
+
 ## Bot commands
 
 Gentei's slash commands are available at `/gentei`. Responses are only visible to the sender.
